@@ -4,7 +4,7 @@ Build a trail assistant, compare two race courses or turn a route into a poster.
 
 | Start here | What you get |
 | --- | --- |
-| [TypeScript](sdk) | Local GPX parsing and typed requests for 59 REST operations |
+| [TypeScript](sdk) · [npm](https://www.npmjs.com/package/gpx-toys) | Local GPX parsing and typed requests for 59 REST operations |
 | [Agent examples](examples) | Six hiking integrations, a Next.js poster handler and a Cloudflare Worker |
 | [Test data](benchmark) | Six fictional GPX files and 13 reproducible cases |
 | [Gradio and MCP](spaces) | Daylight, observed snow, race margins and media exports |

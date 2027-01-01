@@ -3,7 +3,7 @@
 Parse GPX locally in Node 22+ or a browser bundle. Use the typed client to call [59 REST operations](https://gpx.toys/developers). ESM.
 
 ```sh
-npm install https://github.com/AG-ITAcademy/gpx-toys-integrations/releases/download/v0.1.0/gpx-toys-0.1.0.tgz
+npm install gpx-toys
 ```
 
 ```ts
@@ -15,6 +15,8 @@ if (userApproved) {
   const { name, blob } = download(result);
 }
 ```
+
+[npm registry](https://www.npmjs.com/package/gpx-toys) · [Download version 0.1.0](https://github.com/AG-ITAcademy/gpx-toys-integrations/releases/download/v0.1.0/gpx-toys-0.1.0.tgz)
 
 Use parseGpx(xml) for strings. Local parsing accepts tracks, routes and waypoints. Distance uses a spherical approximation and skips gaps between segments. It checks structure and coordinate bounds, without full schema validation. Keep the original XML to preserve extensions.
 
