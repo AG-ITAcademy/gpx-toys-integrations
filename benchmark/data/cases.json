@@ -1,0 +1,153 @@
+[
+  {
+    "id": "distance",
+    "file": "pass.gpx",
+    "operation": "analyze",
+    "args": {},
+    "expect": {
+      "summary.points": 11,
+      "summary.distance_m": 4948.97,
+      "summary.ascent_m": 270
+    }
+  },
+  {
+    "id": "gap",
+    "file": "gap.gpx",
+    "operation": "analyze",
+    "args": {},
+    "expect": {
+      "summary.segments": 2,
+      "summary.distance_m": 4214.82
+    }
+  },
+  {
+    "id": "elevation",
+    "file": "spike.gpx",
+    "operation": "analyze",
+    "args": {},
+    "expect": {
+      "summary.ascent_m": 6760
+    }
+  },
+  {
+    "id": "corrupt",
+    "file": "broken.gpx",
+    "operation": "analyze",
+    "args": {},
+    "expect": {
+      "status": 422
+    }
+  },
+  {
+    "id": "implausible",
+    "file": "jump.gpx",
+    "operation": "forensic",
+    "args": {},
+    "expect": {
+      "report.findings.0.code": "spike"
+    }
+  },
+  {
+    "id": "compare",
+    "file": "pass.gpx",
+    "operation": "compare",
+    "args": {
+      "reference_gpx": "detour.gpx"
+    },
+    "expect": {
+      "report.difference.distance_m": -820.02
+    }
+  },
+  {
+    "id": "pacing",
+    "file": "pass.gpx",
+    "operation": "pace",
+    "args": {
+      "speed_kmh": 5
+    },
+    "expect": {
+      "report.estimated_s": 5183
+    }
+  },
+  {
+    "id": "summer",
+    "file": "pass.gpx",
+    "operation": "daylight",
+    "args": {
+      "start_time": "2025-06-21T08:00:00Z"
+    },
+    "expect": {
+      "report.departures.0.checkpoints.0.daylight": true,
+      "report.departures.0.finish": "2025-06-21T08:50:00Z"
+    }
+  },
+  {
+    "id": "winter night",
+    "file": "pass.gpx",
+    "operation": "daylight",
+    "args": {
+      "start_time": "2025-12-21T23:00:00Z"
+    },
+    "expect": {
+      "report.departures.0.checkpoints.0.daylight": false
+    }
+  },
+  {
+    "id": "snow consent",
+    "file": "pass.gpx",
+    "operation": "snow_cover",
+    "args": {
+      "allow_external": false
+    },
+    "expect": {
+      "status": 422
+    }
+  },
+  {
+    "id": "weather consent",
+    "file": "pass.gpx",
+    "operation": "route_conditions",
+    "args": {
+      "allow_external": false
+    },
+    "expect": {
+      "status": 422
+    }
+  },
+  {
+    "id": "privacy",
+    "file": "pass.gpx",
+    "operation": "privacy",
+    "args": {
+      "radius_m": 500,
+      "zones": [
+        {
+          "lat": 46.45,
+          "lon": 10.72
+        },
+        {
+          "lat": 46.456,
+          "lon": 10.76
+        }
+      ]
+    },
+    "expect": {
+      "privacy": true
+    }
+  },
+  {
+    "id": "conversion",
+    "file": "pass.gpx",
+    "operation": "convert",
+    "args": {
+      "format": "geojson"
+    },
+    "expect": {
+      "geojson.features.0.geometry.coordinates.0": [
+        10.72,
+        46.45,
+        1600
+      ]
+    }
+  }
+]

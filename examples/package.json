@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "gpx-toys": "file:../sdk",
+    "@ai-sdk/mcp": "latest",
+    "ai": "latest",
+    "zod": "latest",
+    "typescript": "^5.9.3",
+    "@types/node": "^22.0.0"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "gpx-toys",
+  "version": "0.1.0",
+  "description": "Read GPX locally and call the GPX Toys API from TypeScript, Node.js or a browser.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AG-ITAcademy/gpx-toys-integrations.git",
+    "directory": "sdk"
+  },
+  "homepage": "https://gpx.toys/developers",
+  "keywords": [
+    "gpx",
+    "gps",
+    "tracks",
+    "trail",
+    "mcp",
+    "geojson"
+  ],
+  "dependencies": {
+    "saxes": "^6.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
