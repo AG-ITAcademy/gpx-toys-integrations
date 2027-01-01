@@ -3,7 +3,7 @@
 Parse GPX locally in Node 22+ or a browser bundle. Use the typed client to call [59 REST operations](https://gpx.toys/developers). ESM.
 
 ```sh
-npm install gpx-toys
+npm install https://github.com/AG-ITAcademy/gpx-toys-integrations/releases/download/v0.1.0/gpx-toys-0.1.0.tgz
 ```
 
 ```ts
